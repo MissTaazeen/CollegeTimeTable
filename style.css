@@ -1,0 +1,56 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.page {
+    width: 50%;
+    margin: 25px auto;
+}
+
+h2, h3 {
+    text-align: center;
+    margin: 4px 0;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 13px;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 5px;
+    vertical-align: middle;
+}
+
+th {
+    font-weight: bold;
+}
+
+td[rowspan] {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footer-table {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.footer-table th,
+.footer-table td {
+    text-align: left;
+    padding: 6px;
+}
